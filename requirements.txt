@@ -1,0 +1,6 @@
+scikit-learn
+pandas
+matplotlib
+numpy
+tabulate
+reportlab
