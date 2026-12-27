@@ -24,7 +24,7 @@ ADIMLAR = [
     "Test seti için predict_proba (pozitif sınıf olasılığı)",
     "Her eşik (0.1 ... 0.9) için: tahmin = olasılık >= eşik\nprecision ve recall hesapla",
     "Eşik / precision / recall tablosu + PR grafiği üret",
-    "Senaryo kurallarını uygula (hastalık: recall >= 0.95,\nspam: precision >= 0.95) -> senaryo karar tablosu",
+    "Senaryo kurallarını uygula (hastalık: recall >= 0.98,\nspam: precision >= 0.99) -> senaryo karar tablosu",
     "Bonus: --esik veya --interaktif ile tek eşik sonucu yazdır",
 ]
 fig, ax = plt.subplots(figsize=(7, 10))
@@ -78,7 +78,7 @@ story += [Paragraph("2. Yöntem", h1), Paragraph(
     "LogisticRegression içeren bir pipeline eğitildi. Test seti için predict_proba ile pozitif sınıf "
     "olasılıkları alındı. 0.1 ile 0.9 arasında 0.1 adımla her eşik için olasılık >= eşik olan örnekler "
     "pozitif tahmin edildi ve precision ile recall hesaplandı. İki senaryo için kural tanımlandı: "
-    "hastalık taramasında recall >= 0.95 sağlayan en yüksek eşik, spam filtresinde precision >= 0.95 "
+    "hastalık taramasında recall >= 0.98 sağlayan en yüksek eşik, spam filtresinde precision >= 0.99 "
     "sağlayan en düşük eşik seçildi.", normal)]
 
 story.append(Paragraph("3. Bulgular", h1))
@@ -98,11 +98,11 @@ for r in karar.itertuples():
 story += [Paragraph("4. Yorum ve Sınırlılıklar", h1), Paragraph(
     "Eşik yükseldikçe model pozitif tahmini daha seçici verdiği için precision 0.90'dan 1.00'a çıktı, "
     "recall ise 0.9844'ten 0.7969'a düştü. Bu yüzden iki senaryo için farklı eşikler seçildi: hastalık "
-    "taramasında düşük recall kaçırılan hasta demek olduğundan 0.4, spam filtresinde ise precision'ı "
-    "korurken en yüksek recall'u veren 0.2 seçildi. "
+    "taramasında düşük recall kaçırılan hasta demek olduğundan düşük eşik (0.2), spam filtresinde ise normal maili spam "
+    "yapmamak için yüksek eşik (0.6) seçildi. "
     "Sınırlılıklar: (1) test seti küçüktür (171 örnek), (2) eşikler aynı test seti üzerinden seçildi, "
     "ayrı doğrulama seti kullanılmadı, (3) spam senaryosu ayrı bir spam veri setiyle değil aynı model "
-    "çıktısı üzerinden simüle edildi, (4) 0.95 hedefleri keyfi seçildi ve eşik adımı 0.1 ile kabadır.",
+    "çıktısı üzerinden simüle edildi, (4) 0.98 ve 0.99 hedefleri keyfi seçildi ve eşik adımı 0.1 ile kabadır.",
     normal)]
 
 SimpleDocTemplate("rapor.pdf", pagesize=A4, leftMargin=2*cm, rightMargin=2*cm,

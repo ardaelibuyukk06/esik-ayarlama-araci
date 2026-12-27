@@ -25,8 +25,8 @@ from sklearn.preprocessing import StandardScaler
 
 OUT_DIR = "outputs"
 ESIKLER = np.round(np.arange(0.1, 0.91, 0.1), 1)
-HEDEF_RECALL = 0.95      # hastalık taraması senaryosu
-HEDEF_PRECISION = 0.95   # spam filtresi senaryosu
+HEDEF_RECALL = 0.98      # hastalık taraması senaryosu
+HEDEF_PRECISION = 0.99   # spam filtresi senaryosu
 
 
 def veri_ve_model():

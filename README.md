@@ -31,8 +31,8 @@ python dokuman_uret.py               # akis_semasi.png ve rapor.pdf üretir
 
 | Senaryo | Öncelik | Seçilen eşik | Precision | Recall |
 |---|---|---|---|---|
-| Hastalık taraması | Recall | 0.4 | 0.9839 | 0.9531 |
-| Spam filtresi | Precision | 0.2 | 0.9545 | 0.9844 |
+| Hastalık taraması | Recall | 0.2 | 0.9545 | 0.9844 |
+| Spam filtresi | Precision | 0.6 | 1.0000 | 0.9219 |
 
 ![Precision-Recall Grafiği](outputs/precision_recall_grafigi.png)
 
@@ -40,4 +40,4 @@ python dokuman_uret.py               # akis_semasi.png ve rapor.pdf üretir
 1. Test seti küçüktür (171 örnek); sonuçlar örnekleme değişkenliğinden etkilenebilir.
 2. Eşikler, değerlendirme yapılan aynı test seti üzerinden seçildi; ayrı doğrulama seti yoktur.
 3. Spam senaryosu ayrı bir spam veri setiyle değil, aynı modelin çıktısı üzerinden simüle edildi.
-4. Eşik adımı 0.1 olduğu için hedefe en yakın eşik kaçırılmış olabilir; 0.95 hedefleri keyfi seçildi.
+4. Eşik adımı 0.1 olduğu için hedefe en yakın eşik kaçırılmış olabilir; 0.98 (recall) ve 0.99 (precision) hedefleri keyfi seçildi.

@@ -16,5 +16,5 @@
 
 | senaryo           | oncelik                                |   secilen_esik |   precision |   recall | gerekce                                                                                                                                          |
 |:------------------|:---------------------------------------|---------------:|------------:|---------:|:-------------------------------------------------------------------------------------------------------------------------------------------------|
-| Hastalık taraması | Recall (hasta kaçırmamak)              |            0.4 |      0.9839 |   0.9531 | Kaçırılan hasta (FN) yanlış alarmdan (FP) çok daha maliyetlidir; recall >= 0.95 sağlayan en yüksek eşik seçildi.                                 |
-| Spam filtresi     | Precision (normal maili spam yapmamak) |            0.2 |      0.9545 |   0.9844 | Normal mailin spama düşmesi (FP) bir spamın gelen kutusuna girmesinden (FN) daha maliyetlidir; precision >= 0.95 sağlayan en düşük eşik seçildi. |
+| Hastalık taraması | Recall (hasta kaçırmamak)              |            0.2 |      0.9545 |   0.9844 | Kaçırılan hasta (FN) yanlış alarmdan (FP) çok daha maliyetlidir; recall >= 0.98 sağlayan en yüksek eşik seçildi.                                 |
+| Spam filtresi     | Precision (normal maili spam yapmamak) |            0.6 |      1      |   0.9219 | Normal mailin spama düşmesi (FP) bir spamın gelen kutusuna girmesinden (FN) daha maliyetlidir; precision >= 0.99 sağlayan en düşük eşik seçildi. |
